@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-04",
+      "title": "Warcraft 2 Christmas Map Contest",
+      "text": "Make a Christmas map and win $50 USD, picked by community vote. Submit in the map channel or DM Ember by Sun, Dec 27, 11:59 pm EST. Maps must be new in 2026, max 10 per person. Trees, gifts, candy canes, gingerbread men, snowflakes, anything festive.",
+      "url": "https://discord.com/events/486985105345085441/1578280911127052380"
+    },
+    {
       "date": "2026-10-30",
       "title": "Shift-queued buildings",
       "text": "Hold Shift while placing buildings to queue several in a row. Each queued site shows its footprint and a build-queue symbol, and the worker moves on to the next one when it finishes."
